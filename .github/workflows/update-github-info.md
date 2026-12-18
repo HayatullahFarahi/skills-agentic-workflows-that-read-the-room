@@ -14,6 +14,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -37,8 +38,10 @@ Use these sources:
 - Mona's notes: `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Fetch both public sources, review the current content in
+Web fetch https://awesome-copilot.github.com/workflows/ and fetch the existing public
+sources. Review the current content in
 `site/content/github-info.md`, and update it with concise, practical GitHub
 guidance. Preserve Mona's editorial style and source-attribution requirements:
 mention the GitHub Blog or GitHub Changelog whenever a change comes from that
